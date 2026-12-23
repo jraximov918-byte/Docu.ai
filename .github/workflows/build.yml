@@ -1,5 +1,6 @@
 name: DocuAI build check
 on:
+  workflow_dispatch:
   push:
     branches: [main, repair/nextjs-structure]
   pull_request:
