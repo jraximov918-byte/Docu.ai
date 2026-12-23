@@ -17,4 +17,5 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          AUTH_SECRET: ci-only-secret-change-before-production
+          NEXT_TELEMETRY_DISABLED: "1"
+      - run: npm run test:auth
